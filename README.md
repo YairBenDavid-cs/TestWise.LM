@@ -1,7 +1,7 @@
 # TestWise.LM
 
 **Your AI-powered study partner.**
-
+[![TestWise.LM website](https://img.shields.io/badge/Live_Demo-Try_TestWise.LM_Now-2ea44f?style=for-the-badge)](https://testwiselm.com)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-async-009688?style=flat&logo=fastapi&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-agent-FF6B35?style=flat)
@@ -9,6 +9,8 @@
 ![Redis](https://img.shields.io/badge/Redis-cache-DC382D?style=flat&logo=redis&logoColor=white)
 ![Google OAuth](https://img.shields.io/badge/Google_OAuth-2.0-4285F4?style=flat&logo=google&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-compose-2496ED?style=flat&logo=docker&logoColor=white)
+
+> 🔒 **Note:** The source code for this backend system is currently kept private. This repository serves as an architectural overview, feature demonstration, and technical documentation of the project.
 
 ---
 
@@ -24,6 +26,7 @@
 8. [Database Schema & Data Integrity](#8-database-schema--data-integrity)
 9. [Redis Caching Strategy](#9-redis-caching-strategy)
 10. [Tech Stack Summary](#10-tech-stack-summary)
+    
 
 ---
 
