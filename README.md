@@ -1,7 +1,7 @@
 # TestWise.LM
 
 **Your AI-powered study partner.**
-[![TestWise.LM website](https://img.shields.io/badge/Live_Demo-Try_TestWise.LM_Now-2ea44f?style=for-the-badge)](https://testwiselm.com)
+
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-async-009688?style=flat&logo=fastapi&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-agent-FF6B35?style=flat)
